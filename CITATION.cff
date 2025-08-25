@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite FP2FM as described below."
+title: "FP2FM: From Browser Fingerprints to Feature Models"
+authors:
+  - family-names: "Huyghe"
+    given-names: "Maxime"
+    orcid: "https://orcid.org/0009-0006-8582-0017"
+  - family-names: "Quinton"
+    given-names: "Clément"
+    orcid: "https://orcid.org/0000-0003-3203-6107"
+  - family-names: "Rudametkin"
+    given-names: "Walter"
+    orcid: "https://orcid.org/0000-0003-2903-7600"
+date-released: 2024-06-01
+version: "1.0.0"
+repository-code: "https://github.com/HuygheMaxime/BrowserFM"
+license: "AGPL-3.0"
+keywords:
+  - browser fingerprinting
+  - feature model
+  - privacy
+  - MADWEB
+  - SPLC
+  - software engineering
+  - dataset
+  - python
+preferred-citation:
+  - type: inproceedings
+    title: "Taming the Variability of Browser Fingerprints"
+    authors:
+      - family-names: "Huyghe"
+        given-names: "Maxime"
+      - family-names: "Quinton"
+        given-names: "Clément"
+      - family-names: "Rudametkin"
+        given-names: "Walter"
+    booktitle: "Proceedings of the 28th ACM International Systems and Software Product Line Conference"
+    year: 2024
+    pages: "66--71"
+  - type: inproceedings
+    title: "BrowserFM: A Feature Model-based Approach to Browser Fingerprint Analysis"
+    authors:
+      - family-names: "Huyghe"
+        given-names: "Maxime"
+      - family-names: "Quinton"
+        given-names: "Clément"
+      - family-names: "Rudametkin"
+        given-names: "Walter"
+    booktitle: "MADWeb 2025-Workshop on Measurements, Attacks, and Defenses for the Web"
+    year: 2025
+    pages: "1--10"
